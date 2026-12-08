@@ -1,6 +1,6 @@
 expression 'DirectLake - lh_credit_risk' =
 		let
-		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/d99cd2ea-4b94-4e1c-8d34-4a8d427881ac/a137bce7-2dda-4e8b-9a31-83a0a08e0244", [HierarchicalNavigation=true])
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/a3b154c8-0f15-4865-ac61-1605286d4ed6/97589172-abbc-49e2-8fd5-b60761be9f24", [HierarchicalNavigation=true])
 		in
 		    Source
 	lineageTag: 649647f5-7e4a-4888-b2f2-4c6619be7518

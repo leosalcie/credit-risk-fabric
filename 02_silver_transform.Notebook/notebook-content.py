@@ -16,10 +16,6 @@
 # META           "id": "a137bce7-2dda-4e8b-9a31-83a0a08e0244"
 # META         }
 # META       ]
-# META     },
-# META     "environment": {
-# META       "environmentId": "1fbd03cd-5e4f-9e7f-4fd9-d0702c0250f1",
-# META       "workspaceId": "00000000-0000-0000-0000-000000000000"
 # META     }
 # META   }
 # META }

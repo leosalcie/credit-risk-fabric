@@ -380,7 +380,7 @@ table gold_loan_summary
 		source
 			entityName: gold_loan_summary
 			schemaName: dbo
-			expressionSource: DatabaseQuery
+			expressionSource: 'DirectLake - lh_credit_risk'
 
 	changedProperty = IsHidden
 

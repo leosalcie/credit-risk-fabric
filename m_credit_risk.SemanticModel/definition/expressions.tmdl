@@ -1,8 +1,8 @@
-expression DatabaseQuery =
+expression 'DirectLake - lh_credit_risk' =
 		let
-		    database = Sql.Database("FNEVIII24H5U3LGZOU5UN4N7LI-5LJJZWMUJMOE5DJUJKGUE6EBVQ.datawarehouse.fabric.microsoft.com", "2105aed4-45e4-41cf-8e7d-0e78acaca224")
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/a3b154c8-0f15-4865-ac61-1605286d4ed6/97589172-abbc-49e2-8fd5-b60761be9f24", [HierarchicalNavigation=true])
 		in
-		    database
+		    Source
 	lineageTag: 28aa3bff-da85-4320-b6ca-f5fc1a479a85
 
 	annotation PBI_IncludeFutureArtifacts = False

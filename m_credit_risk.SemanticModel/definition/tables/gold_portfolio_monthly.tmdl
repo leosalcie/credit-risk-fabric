@@ -85,7 +85,7 @@ table gold_portfolio_monthly
 		source
 			entityName: gold_portfolio_monthly
 			schemaName: dbo
-			expressionSource: DatabaseQuery
+			expressionSource: 'DirectLake - lh_credit_risk'
 
 	annotation PBI_ResultType = Table
 

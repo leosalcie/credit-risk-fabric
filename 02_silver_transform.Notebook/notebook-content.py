@@ -8,12 +8,12 @@
 # META   },
 # META   "dependencies": {
 # META     "lakehouse": {
-# META       "default_lakehouse": "a137bce7-2dda-4e8b-9a31-83a0a08e0244",
+# META       "default_lakehouse": "97589172-abbc-49e2-8fd5-b60761be9f24",
 # META       "default_lakehouse_name": "lh_credit_risk",
-# META       "default_lakehouse_workspace_id": "d99cd2ea-4b94-4e1c-8d34-4a8d427881ac",
+# META       "default_lakehouse_workspace_id": "a3b154c8-0f15-4865-ac61-1605286d4ed6",
 # META       "known_lakehouses": [
 # META         {
-# META           "id": "a137bce7-2dda-4e8b-9a31-83a0a08e0244"
+# META           "id": "97589172-abbc-49e2-8fd5-b60761be9f24"
 # META         }
 # META       ]
 # META     }
